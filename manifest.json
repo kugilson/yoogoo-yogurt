@@ -1,0 +1,22 @@
+{
+  "short_name": "Yoogoo",
+  "name": "Yoogoo Yogurt Malaysia",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3075/3075977.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3075/3075977.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#ADD8E6",
+  "background_color": "#F0F9FF",
+  "orientation": "portrait",
+  "scope": "/"
+}
